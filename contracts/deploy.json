@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "EgretBille3ce",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
